@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyquery"
+version = "0.1.0"
+description = "Run SQL queries on CSV, TSV and JSON files. Pure Python, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "dieggoggb" }]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Database",
+]
+
+[project.urls]
+Homepage = "https://github.com/dieggoggb/tinyquery"
+
+[project.scripts]
+tinyquery = "tinyquery.cli:console_main"
+
+[tool.setuptools]
+packages = ["tinyquery"]

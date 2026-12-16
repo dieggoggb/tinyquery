@@ -1,0 +1,8 @@
+[
+  {"sku": "A-100", "name": "Mechanical Keyboard", "category": "peripherals", "price": 89.99, "stock": 42, "tags": ["usb", "rgb"]},
+  {"sku": "A-101", "name": "Wireless Mouse", "category": "peripherals", "price": 24.5, "stock": 130, "tags": ["bluetooth"]},
+  {"sku": "B-200", "name": "27in Monitor", "category": "displays", "price": 279.0, "stock": 12, "tags": []},
+  {"sku": "B-201", "name": "Portable Monitor", "category": "displays", "price": 159.0, "stock": 0},
+  {"sku": "C-300", "name": "USB-C Hub", "category": "accessories", "price": 34.99, "stock": 77, "discontinued": true},
+  {"sku": "C-301", "name": "Laptop Stand", "category": "accessories", "price": null, "stock": 15}
+]

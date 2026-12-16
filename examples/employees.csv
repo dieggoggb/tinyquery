@@ -1,0 +1,17 @@
+id,name,dept,salary,age,city,remote,start_date,bonus
+1,Alice Johnson,Engineering,125000,34,San Francisco,true,2018-03-12,15000
+2,Bob Smith,Engineering,98000,28,Austin,false,2021-07-01,8000
+3,Carol White,Marketing,72000,41,New York,false,2015-11-23,
+4,David Brown,Sales,65000,25,Chicago,true,2022-01-17,12000
+5,Eve Davis,Engineering,142000,45,Seattle,true,2012-06-04,20000
+6,Frank Miller,Sales,71000,38,Chicago,false,2017-09-30,15500
+7,Grace Lee,Design,88000,31,San Francisco,true,2019-04-15,
+8,Henry Wilson,Marketing,69000,29,New York,true,2020-10-05,4000
+9,Ivy Chen,Engineering,115000,30,Seattle,false,2019-02-11,11000
+10,Jack Taylor,Sales,59000,23,Austin,true,2023-05-22,3000
+11,Karen Moore,Design,93000,36,Austin,false,2016-08-08,7000
+12,Leo Martinez,Engineering,105000,27,Austin,true,2020-03-02,9000
+13,Mia Anderson,HR,62000,44,Chicago,false,2014-12-01,
+14,Noah Thomas,Sales,82000,33,New York,false,2018-06-19,21000
+15,Olivia Jackson,HR,67000,39,Seattle,true,2017-01-09,2500
+16,"Paul O'Neil, Jr.",Marketing,78000,47,San Francisco,false,2011-05-30,6000
